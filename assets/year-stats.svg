@@ -6,22 +6,22 @@
 .s{font:italic 11px 'Segoe UI',Ubuntu,Sans-Serif;fill:#565f89}
 </style>
 <rect width="495" height="210" rx="6" fill="#1a1b27"/>
-<text x="25" y="36" class="t">Mughira's 2026 Stats ⚡</text>
+<text x="25" y="36" class="t">Mughira's 2027 Stats ⚡</text>
 <text x="25" y="72" class="l">Total contributions:</text>
-<text x="240" y="72" class="v" text-anchor="end">1,641</text>
+<text x="240" y="72" class="v" text-anchor="end">0</text>
 <text x="25" y="102" class="l">Private contributions:</text>
-<text x="240" y="102" class="v" text-anchor="end">1,599</text>
+<text x="240" y="102" class="v" text-anchor="end">0</text>
 <text x="25" y="132" class="l">Public commits:</text>
-<text x="240" y="132" class="v" text-anchor="end">34</text>
+<text x="240" y="132" class="v" text-anchor="end">0</text>
 <text x="25" y="162" class="l">Public PRs:</text>
-<text x="240" y="162" class="v" text-anchor="end">1</text>
+<text x="240" y="162" class="v" text-anchor="end">0</text>
 <text x="260" y="72" class="l">Active days:</text>
-<text x="475" y="72" class="v" text-anchor="end">174 / 365</text>
+<text x="475" y="72" class="v" text-anchor="end">0 / 1</text>
 <text x="260" y="102" class="l">Current streak:</text>
 <text x="475" y="102" class="v" text-anchor="end">0 days</text>
 <text x="260" y="132" class="l">Longest streak:</text>
-<text x="475" y="132" class="v" text-anchor="end">16 days</text>
+<text x="475" y="132" class="v" text-anchor="end">0 days</text>
 <text x="260" y="162" class="l">Busiest day:</text>
-<text x="475" y="162" class="v" text-anchor="end">133 on Dec 20</text>
+<text x="475" y="162" class="v" text-anchor="end">n/a</text>
 <text x="25" y="196" class="s">This year only. We don't talk about last year.</text>
 </svg>
